@@ -1,0 +1,21 @@
+INSTRUÇÕES RÁPIDAS - vdown_multiplas_redes
+
+Como rodar localmente:
+1) Crie um ambiente virtual (recomendado):
+   python -m venv venv
+   source venv/bin/activate   (Linux/macOS)
+   venv\Scripts\activate    (Windows)
+
+2) Instale dependências:
+   pip install -r requirements.txt
+
+3) Inicie o app:
+   python app.py
+
+4) Acesse no navegador:
+   http://localhost:10000
+
+Nota sobre ngrok / render / hospedagem:
+- Para expor publicamente, use ngrok ou suba no Render (ou Railway).
+- No Render, use start command: gunicorn app:app
+- Porta padrão do app: 10000
